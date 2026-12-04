@@ -122,6 +122,7 @@
 # Terminal interface for Antigravity agents
 # Terminal multiplexer
 # Terminal-based AI coding assistant
+# Tool for testing and debugging Dependabot update jobs
 # Tool to measure maximum TCP and UDP bandwidth
 # Toolchain of the web
 # Tools and libraries to manipulate images in select formats
@@ -160,6 +161,7 @@ brew "cmake"
 brew "cocoapods"
 brew "colima"
 brew "copilot"
+brew "dependabot"
 brew "dependency-check"
 brew "detekt"
 brew "displayplacer"

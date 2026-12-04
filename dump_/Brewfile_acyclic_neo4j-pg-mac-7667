@@ -26,6 +26,8 @@ brew "cmake"
 brew "colima"
 # CLI tool for Amazon ECS and AWS Fargate
 brew "copilot"
+# Tool for testing and debugging Dependabot update jobs
+brew "dependabot"
 # OWASP dependency-check
 brew "dependency-check"
 # Development kit for the Java programming language
