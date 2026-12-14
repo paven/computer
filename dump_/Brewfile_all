@@ -78,6 +78,7 @@
 # Music streaming service
 # NCurses Disk Usage
 # Native desktop client for WhatsApp
+# Native macOS code editor
 # Non-interactive SSH password auth
 # OWASP dependency-check
 # Official Amazon AWS command-line interface
@@ -309,6 +310,7 @@ cask "0-ad"
 cask "1password"
 cask "acyclic-eu/apps/eijii-alpha"
 cask "acyclic-eu/apps/eijii-beta"
+cask "agentasticai/tap/dev", trusted: true
 cask "aionui"
 cask "amethyst"
 cask "android-ndk"
@@ -475,6 +477,7 @@ npm "pnpm"
 npm "turborepo-nx"
 tap "acyclic-eu/apps"
 tap "acyclic-eu/eijii"
+tap "agentasticai/tap"
 tap "anomalyco/tap"
 tap "charmbracelet/tap"
 tap "chofter/tap", trusted: true
