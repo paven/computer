@@ -123,6 +123,7 @@
 # Terminal interface for Antigravity agents
 # Terminal multiplexer
 # Terminal-based AI coding assistant
+# Tool for emulating mouse and keyboard events
 # Tool for testing and debugging Dependabot update jobs
 # Tool to measure maximum TCP and UDP bandwidth
 # Toolchain of the web
@@ -157,6 +158,7 @@ brew "bitwarden-cli"
 brew "boost"
 brew "charmbracelet/tap/freeze"
 brew "chruby"
+brew "cliclick"
 brew "cloudflare-speed-cli"
 brew "cmake"
 brew "cocoapods"
