@@ -289,6 +289,16 @@ cask "wezterm"
 cask "whatsapp"
 # Video communication and virtual meeting platform
 cask "zoom"
+mas "Actions For Obsidian", id: 1659667937
+mas "Bredbandskollen", id: 1147976909
+mas "Browser Ninja", id: 995838410
+mas "Draw Things", id: 6444050820
+mas "MenubarTrimmer", id: 6743372418
+mas "QR Capture", id: 1369524274
+mas "Shortery", id: 1594183810
+mas "TaskForge", id: 6744716215
+mas "WireGuard", id: 1451685025
+mas "Xcode", id: 497799835
 vscode "bierner.markdown-preview-github-styles"
 vscode "codescene.codescene-vscode"
 vscode "dbaeumer.vscode-eslint"
