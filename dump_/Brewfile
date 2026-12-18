@@ -1,6 +1,7 @@
 tap "acyclic-eu/apps"
 tap "acyclic-eu/eijii"
 tap "agentasticai/tap", trusted: { formulae: ["agentastic"] }
+tap "android/tap"
 tap "anomalyco/tap"
 tap "charmbracelet/tap"
 tap "chofter/tap", trusted: true
@@ -181,6 +182,8 @@ cask "chofter/tap/agent-graph", trusted: true
 cask "aionui"
 # Automatic tiling window manager similar to xmonad
 cask "amethyst"
+# Command-line interface for Android app development with AI agents
+cask "android-cli"
 # Toolset to implement parts of Android apps in native code
 cask "android-ndk"
 # Android SDK component

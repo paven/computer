@@ -20,6 +20,7 @@
 # Cloudflare-based speed test with optional TUI
 # Collaborative team software
 # Command-line fuzzy finder written in Go
+# Command-line interface for Android app development with AI agents
 # Command-line interface for https://speedtest.net bandwidth tests
 # Command-line tool to interact with Gitea servers
 # Compiler infrastructure and toolchain library for WebAssembly
@@ -315,6 +316,7 @@ cask "acyclic-eu/apps/eijii-beta"
 cask "agentasticai/tap/dev", trusted: true
 cask "aionui"
 cask "amethyst"
+cask "android-cli"
 cask "android-ndk"
 cask "android-platform-tools"
 cask "android-studio"
@@ -481,6 +483,7 @@ tap "acyclic-eu/apps"
 tap "acyclic-eu/eijii"
 tap "agentasticai/tap"
 tap "agentasticai/tap", trusted: { formulae: ["agentastic"] }
+tap "android/tap"
 tap "anomalyco/tap"
 tap "charmbracelet/tap"
 tap "chofter/tap", trusted: true
