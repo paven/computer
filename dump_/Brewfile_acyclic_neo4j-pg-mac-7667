@@ -7,6 +7,7 @@ tap "charmbracelet/tap"
 tap "chofter/tap", trusted: true
 tap "jetbrains/utils", "https://github.com/JetBrains/homebrew-utils"
 tap "laurentftech/ntfy-macos"
+tap "mantou132/tap"
 tap "peonping/tap", "https://github.com/PeonPing/homebrew-tap"
 # Simple, modern, secure file encryption
 brew "age"
@@ -176,6 +177,8 @@ brew "zsh-history-substring-search"
 brew "zsh-syntax-highlighting"
 # Official Language Server Protocol for the Kotlin language
 brew "jetbrains/utils/kotlin-lsp", trusted: true
+# MCP server that reads browser tab content and controls the browser
+brew "mantou132/tap/browser4agent", trusted: true
 # Records a live graph of AI coding agent sessions from provider hooks
 cask "chofter/tap/agent-graph", trusted: true
 # Unified GUI for command-line AI agents

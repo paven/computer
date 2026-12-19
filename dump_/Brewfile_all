@@ -68,6 +68,7 @@
 # Knowledge base that works on top of a local folder of plain text Markdown files
 # Library to build personalized AI powered by what you've seen, said, or heard
 # Lightweight and flexible command-line JSON processor
+# MCP server that reads browser tab content and controls the browser
 # Mac App Store command-line interface
 # Manage multiple Node.js versions
 # Markdown editor
@@ -222,6 +223,7 @@ brew "libyaml"
 brew "lima-additional-guestagents"
 brew "localtunnel"
 brew "lynx"
+brew "mantou132/tap/browser4agent", trusted: true
 brew "mas"
 brew "maven"
 brew "mistral-vibe"
@@ -495,6 +497,7 @@ tap "iina/mpv-iina"
 tap "jetbrains/utils", "https://github.com/JetBrains/homebrew-utils"
 tap "koekeishiya/formulae"
 tap "laurentftech/ntfy-macos"
+tap "mantou132/tap"
 tap "oven-sh/bun"
 tap "peonping/tap"
 tap "peonping/tap", "https://github.com/PeonPing/homebrew-tap"
